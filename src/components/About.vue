@@ -67,6 +67,7 @@ onBeforeUnmount(() => {
         If you love this project, please consider supporting it on <a href="https://github.com/sponsors/anvaka" class='normal'>GitHub</a> or
         <a href="https://www.paypal.com/paypalme/anvakos/5" class='normal'>PayPal</a>.
         Follow me on <a href="https://twitter.com/anvaka" class='normal'>Twitter</a> for updates. The source code is <a href="https://github.com/anvaka/map-of-github" class='normal'>here</a>.
+        See my other projects at <a href="https://anvaka.com" class='normal'>anvaka.com</a>.
       </p>
       <p>
         Gratefully yours, <br>

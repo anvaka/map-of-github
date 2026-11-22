@@ -90,6 +90,8 @@ that matches the data.
 If you find this project useful and would like to support it - please join [the support group](https://github.com/sponsors/anvaka).
 If you need any help with this project or have any questions - don't hesitate to open an issue here or ping me on [twitter](https://twitter.com/anvaka)
 
+See my other projects at [anvaka.com](https://anvaka.com).
+
 Thank you to all my friends and supporters who helped me to get this project off the ground:
 Ryan, Andrey, Alex, Dmytro. You are awesome!
 
